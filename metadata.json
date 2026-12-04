@@ -1,0 +1,8 @@
+{
+  "name": "MAISON ÉLAN",
+  "description": "Contemporary luxury fashion boutique in Lagos, Nigeria offering curated clothing, handbags, footwear, and accessories. Wear the moment. Own the presence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
